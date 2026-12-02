@@ -1,0 +1,4 @@
+Drone[[:space:]]Shooting_Data/*.assets filter=lfs diff=lfs merge=lfs -text
+Drone[[:space:]]Shooting_Data/*.resS filter=lfs diff=lfs merge=lfs -text
+*.assets filter=lfs diff=lfs merge=lfs -text
+*.resS filter=lfs diff=lfs merge=lfs -text
